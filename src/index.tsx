@@ -1,0 +1,24 @@
+
+
+// 1. index.tsx
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+import './index.css';
+import App from './App';
+import { AuthProvider } from './context/AuthContext';
+import { ModuleProvider } from './context/ModuleContext';
+
+
+const root = ReactDOM.createRoot(document.getElementById('root')!);
+root.render(
+<React.StrictMode>
+<BrowserRouter>
+<AuthProvider>
+<ModuleProvider>
+<App />
+</ModuleProvider>
+</AuthProvider>
+</BrowserRouter>
+</React.StrictMode>
+);
